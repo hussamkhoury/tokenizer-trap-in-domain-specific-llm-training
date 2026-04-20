@@ -1,0 +1,14 @@
+[project]
+name = "tokenizer-trap-in-domain-specific-llm-training"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+"transformers>=4.40.0",      # For loading the pre-trained Llama 3 tokenizer
+"tokenizers>=0.15.0",        # For training our custom BPE tokenizer from scratch
+"datasets>=2.18.0",          # To easily download a massive medical corpus
+"matplotlib>=3.8.0",         # For creating our portfolio visualization
+"numpy>=1.26.0",             # For mathematical operations (O(n^2) calculations)
+"tqdm>=4.66.0" 
+]
